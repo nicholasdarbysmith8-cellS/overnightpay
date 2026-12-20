@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; }
+html { scroll-behavior: smooth; }
+body { background: #070B14; }
+::selection { background: #F59E0B; color: #070B14; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+@keyframes floaty { 0%,100%{ transform: translateY(0)} 50%{ transform: translateY(-8px)} }
+@keyframes ticker { 0%{ transform: translateX(0)} 100%{ transform: translateX(-50%)} }
+.animate-floaty { animation: floaty 5s ease-in-out infinite; }
+.animate-ticker { animation: ticker 30s linear infinite; }
